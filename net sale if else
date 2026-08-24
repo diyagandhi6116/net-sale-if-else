@@ -1,0 +1,23 @@
+#include<stdio.h>
+int main()
+{
+    float gross,discount,net;
+    printf("Enter value of gross:");
+    scanf("%f",&gross);
+    if(gross>20000)
+    {
+        net =gross -(15.0/100.0*gross);
+        printf("Net salary =%f",net);
+    }
+    else if(gross>10000)
+    {
+        net =gross -(10.0/100.0*gross);
+        printf("Net salary =%f",net);
+    }
+    else 
+    {
+        net =gross -(5.0/100.0*gross);
+        printf("Net salary =%f",net);
+    }
+    return 0;
+}
